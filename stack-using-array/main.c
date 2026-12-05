@@ -78,7 +78,7 @@ int main(){
 			break;
 		}
 		else{
-			printf("Enter Valid Number \n");
+			printf("Enter a Valid Number \n");
 		}
 
 	}
