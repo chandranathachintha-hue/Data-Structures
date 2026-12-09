@@ -13,14 +13,13 @@ void enqueue(int value){
     temp->link = NULL;
 
     if(front == NULL){
-        front = temp;
-        rear = temp;
+        front = rear = temp;
     }
     else{
         rear->link = temp;
         rear = temp;
     }
-    printf("%d is Added Successfully \n",value);
+    printf("%d is Enqueued Successfully \n",value);
 }
 
 void dequeue(){
@@ -32,16 +31,17 @@ void dequeue(){
         front = front->link;
         ptr->link = NULL;
         free(ptr);
-        printf("Dequeue operation is performed\n");
+        if(front == NULL)
+            rear = NULL;
+        printf("Dequeued successfully \n");
     }
-
 }
 
 void peek(){
     if(front == NULL)
         printf("Queue is Empty\n");
     else{
-        printf("peek value is : %d \n",front->data);
+        printf("peek element is : %d \n",front->data);
     }
 }
 
