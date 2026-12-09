@@ -1,10 +1,10 @@
+//Stack Implementation using Linked List
 #include <stdio.h>
 #include <stdlib.h>
 
 struct node {
     int data;
     struct node *link;
-
 };
 
 struct node *top = NULL;
@@ -34,13 +34,12 @@ void pop(){
         printf("%d is Removed Successfully\n",p->data);
         free(p);
     }
-
 }
 void peek(){
     if(top == NULL)
         printf("Stack is Empty\n");
     else{
-        printf("%d is Peek value \n",top->data);
+        printf("Peek Element : %d \n",top->data);
     }
 }
 void display(){
@@ -48,12 +47,11 @@ void display(){
         printf("Stack is Empty\n");
     else{
         struct node *p = top;
-        printf("stack values : \n");
+        printf("stack Elements : \n");
         while(p!=NULL){
             printf("%d \n",p->data);
             p = p->link;
         }
-        printf("\n");
     }
 
 }
